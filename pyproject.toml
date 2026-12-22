@@ -23,7 +23,7 @@ dev = [
 ]
 embeddings = [
     "sentence-transformers>=2.2",
-    "torch>=1.13",
+    "torch>=2.13.0",
 ]
 
 [project.scripts]
